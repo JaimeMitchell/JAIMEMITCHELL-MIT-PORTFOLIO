@@ -139,7 +139,7 @@ nav a:hover::after,
 }
 
 .hero {
-  min-height: calc(100vh - 84px);
+  min-height: 360px;
   padding: 38px 3.5vw 44px;
   display: flex;
   flex-direction: column;
@@ -185,6 +185,14 @@ nav a:hover::after,
   display: flex;
   justify-content: space-between;
   align-items: end;
+}
+
+.hero-note {
+  max-width: 480px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(18px, 2vw, 27px);
+  line-height: 1.25;
+  font-style: italic;
 }
 
 .hero-footer p {
@@ -260,12 +268,19 @@ nav a:hover::after,
   font-style: italic;
 }
 
-.manifesto-copy > p {
-  width: 54%;
-  margin-left: 46%;
+.practice-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.practice-columns p {
+  margin: 0;
   font-size: clamp(17px, 1.5vw, 21px);
   line-height: 1.55;
 }
+
 
 .lab-fit {
   display: grid;
@@ -294,7 +309,7 @@ nav a:hover::after,
 
 .lab-fit-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   margin-top: 70px;
   border-top: 1px solid rgba(243, 240, 232, 0.6);
 }
@@ -807,8 +822,17 @@ nav a:hover::after,
   display: grid;
   grid-template-columns: 18% 82%;
   padding: 70px 3.5vw 90px;
-  background: var(--paper);
-  border-top: 1px solid var(--line);
+  background: var(--ink);
+  color: var(--paper);
+  border-top: 1px solid rgba(243, 240, 232, 0.2);
+}
+
+.corpus .section-label span {
+  color: var(--lime);
+}
+
+.corpus-grid {
+  border-top: 1px solid var(--paper);
 }
 
 .corpus h2 {
@@ -832,12 +856,12 @@ nav a:hover::after,
   flex-direction: column;
   gap: 14px;
   padding: 18px 20px 18px 0;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid rgba(243, 240, 232, 0.28);
 }
 
 .corpus-grid article:nth-child(even) {
   padding-left: 20px;
-  border-left: 1px solid var(--line);
+  border-left: 1px solid rgba(243, 240, 232, 0.28);
 }
 
 .corpus-grid article:last-child {
@@ -858,19 +882,19 @@ nav a:hover::after,
   font-size: 9px;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: var(--blue);
+  color: var(--lime);
 }
 
 .corpus-grid a {
   width: fit-content;
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(16px, 1.7vw, 22px);
-  border-bottom: 1px solid var(--ink);
+  border-bottom: 1px solid var(--paper);
   padding-bottom: 3px;
 }
 
 .corpus-grid a:hover {
-  color: var(--blue);
+  color: var(--lime);
 }
 
 footer {
@@ -965,7 +989,7 @@ footer {
   }
 
   .hero {
-    min-height: 720px;
+    min-height: 420px;
   }
 
   .hero h1 {
@@ -985,8 +1009,8 @@ footer {
     margin-bottom: 45px;
   }
 
-  .manifesto-copy > p {
-    width: 70%;
+  .practice-columns {
+    grid-template-columns: 1fr 1fr;
   }
 
   .lab-fit-grid {
@@ -1042,13 +1066,18 @@ footer {
 
 @media (max-width: 600px) {
   .site-header {
-    height: 70px;
+    height: 112px;
     grid-template-columns: 44px 1fr auto;
+    grid-template-rows: 44px 44px;
     gap: 8px;
   }
 
   nav {
-    gap: 8px;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: stretch;
+    justify-content: space-between;
+    gap: 4px;
     font-size: 12px;
   }
 
@@ -1057,8 +1086,9 @@ footer {
   }
 
   .hero {
-    min-height: calc(100svh - 70px);
+    min-height: 260px;
     padding-top: 24px;
+    padding-bottom: 28px;
   }
 
   .hero-kicker {
@@ -1098,9 +1128,9 @@ footer {
     margin-bottom: 40px;
   }
 
-  .manifesto-copy > p {
-    width: 100%;
-    margin-left: 0;
+  .practice-columns {
+    grid-template-columns: 1fr;
+    gap: 28px;
   }
 
   .section-heading h2 {
