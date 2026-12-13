@@ -98,8 +98,8 @@ button:focus-visible {
 
 nav {
   display: flex;
-  gap: 38px;
-  font-size: 15px;
+  gap: 24px;
+  font-size: 14px;
   font-weight: 700;
 }
 
@@ -868,7 +868,7 @@ nav a:hover::after,
 .corpus-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  border-top: 1px solid var(--ink);
+  border-top: 1px solid var(--paper);
 }
 
 .corpus-grid article {
@@ -900,7 +900,8 @@ nav a:hover::after,
 }
 
 .corpus-grid span {
-  font-size: 9px;
+  font-size: 12px;
+  line-height: 1.4;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--lime);
@@ -921,8 +922,9 @@ nav a:hover::after,
 footer {
   min-height: 380px;
   padding: 45px 3.5vw 30px;
-  background: var(--ink);
+  background: var(--blue);
   color: var(--paper);
+  border-top: 1px solid var(--paper);
   display: grid;
   grid-template-columns: 20% 55% 25%;
   align-items: start;
@@ -961,7 +963,7 @@ footer {
 
 .footer-links a {
   border-bottom: 0;
-  font-size: 11px;
+  font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   opacity: 0.75;
@@ -1091,6 +1093,10 @@ footer {
     grid-template-columns: 44px 1fr auto;
     grid-template-rows: 44px 44px;
     gap: 8px;
+  }
+
+  [id] {
+    scroll-margin-top: 112px;
   }
 
   nav {
