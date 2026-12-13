@@ -922,9 +922,9 @@ nav a:hover::after,
 footer {
   min-height: 380px;
   padding: 45px 3.5vw 30px;
-  background: var(--blue);
-  color: var(--paper);
-  border-top: 1px solid var(--paper);
+  background: var(--paper);
+  color: var(--ink);
+  border-top: 1px solid var(--ink);
   display: grid;
   grid-template-columns: 20% 55% 25%;
   align-items: start;
@@ -933,7 +933,7 @@ footer {
 .footer-mark {
   width: 80px;
   height: 80px;
-  border: 1px solid var(--paper);
+  border: 1px solid var(--ink);
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -951,7 +951,7 @@ footer {
 
 .footer-main a {
   font-size: 15px;
-  border-bottom: 1px solid var(--paper);
+  border-bottom: 1px solid var(--ink);
   padding-bottom: 5px;
 }
 
