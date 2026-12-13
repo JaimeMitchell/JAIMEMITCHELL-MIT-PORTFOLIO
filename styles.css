@@ -405,12 +405,24 @@ nav a:hover::after,
   color: var(--paper);
 }
 
+.project-card--ink .project-copy p,
+.project-card--blue .project-copy p,
+.project-card--lime .project-copy p,
+.project-card--coral .project-copy p {
+  color: var(--ink);
+}
+
+.project-card--ink .project-copy p {
+  color: var(--paper);
+}
+
 .project-meta {
   display: flex;
   justify-content: space-between;
   padding-bottom: 14px;
   border-bottom: 1px solid currentColor;
-  font-size: 10px;
+  font-size: 12px;
+  line-height: 1.4;
   text-transform: uppercase;
   letter-spacing: 0.12em;
 }
@@ -689,8 +701,8 @@ nav a:hover::after,
 
 .project-copy p {
   margin: 0;
-  font-size: 13px;
-  line-height: 1.45;
+  font-size: 16px;
+  line-height: 1.5;
 }
 
 .tags {
@@ -719,8 +731,12 @@ nav a:hover::after,
 .down-note {
   border: 1px solid currentColor;
   border-radius: 999px;
-  padding: 7px 9px;
-  font-size: 9px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 12px;
+  font-size: 12px;
+  line-height: 1.2;
   text-transform: uppercase;
   letter-spacing: 0.09em;
 }
@@ -732,6 +748,11 @@ nav a:hover::after,
 .project-links a:hover {
   background: currentColor;
   color: var(--paper);
+}
+
+.project-card--ink .project-links a:hover {
+  background: var(--lime);
+  color: var(--ink);
 }
 
 .trajectory {
