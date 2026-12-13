@@ -37,6 +37,29 @@ a {
   text-decoration: none;
 }
 
+.skip-link {
+  position: fixed;
+  left: 16px;
+  top: -80px;
+  z-index: 100;
+  background: var(--ink);
+  color: var(--paper);
+  border: 2px solid var(--paper);
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 4px;
+}
+
 .site-header {
   height: 84px;
   display: grid;
@@ -44,6 +67,14 @@ a {
   align-items: center;
   padding: 0 3.5vw;
   border-bottom: 1px solid var(--line);
+  background: var(--paper);
+  position: sticky;
+  top: 0;
+  z-index: 15;
+}
+
+[id] {
+  scroll-margin-top: 84px;
 }
 
 .wordmark {
@@ -68,13 +99,16 @@ a {
 nav {
   display: flex;
   gap: 38px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
 }
 
 nav a,
 .contact-link {
   position: relative;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
 }
 
 nav a::after,
@@ -96,7 +130,7 @@ nav a:hover::after,
 
 .contact-link {
   justify-self: end;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
 }
 
@@ -916,11 +950,18 @@ footer {
 
 @media (max-width: 900px) {
   .site-header {
-    grid-template-columns: 1fr auto;
+    grid-template-columns: 44px 1fr auto;
+    gap: 18px;
   }
 
   nav {
-    display: none;
+    justify-self: center;
+    gap: 18px;
+    font-size: 14px;
+  }
+
+  .contact-link {
+    justify-self: end;
   }
 
   .hero {
@@ -1002,10 +1043,17 @@ footer {
 @media (max-width: 600px) {
   .site-header {
     height: 70px;
+    grid-template-columns: 44px 1fr auto;
+    gap: 8px;
+  }
+
+  nav {
+    gap: 8px;
+    font-size: 12px;
   }
 
   .contact-link {
-    font-size: 12px;
+    font-size: 13px;
   }
 
   .hero {
