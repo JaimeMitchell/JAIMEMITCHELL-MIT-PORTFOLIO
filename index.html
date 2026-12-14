@@ -14,9 +14,10 @@
     <a class="skip-link" href="#practice">Skip to main content</a>
     <div class="grain" aria-hidden="true"></div>
     <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Jaime Mitchell, home">
-        <span>JM</span>
-      </a>
+      <div class="wordmark">
+        <span class="wordmark-name">Jaime Mitchell</span>
+        <span class="wordmark-detail">MIT Media Lab Application</span>
+      </div>
       <nav aria-label="Portfolio sections">
         <a href="#practice">Practice</a>
         <a href="#work">Projects</a>
@@ -34,23 +35,18 @@
         </div>
         <div class="manifesto-copy">
           <h2 id="practice-title" class="reveal">
-            I turn constraint into an invitation to
-            <span>make, connect & heal.</span>
+            I turn calamity and constraint into an invitation to
+            <span>make, connect & heal through play.</span>
           </h2>
           <div class="practice-columns">
             <p class="reveal">
-              I’m Jaime Mitchell—a toy designer turned AI engineer and
-              community technologist, bringing 25 years across product design,
-              software, cloud infrastructure, horticulture, film, and social
-              justice to the MIT Media Lab.
+              Hi! I’m Jaime Mitchell— a toy designer, gardener, arborist, rescuer of cats stuck in trees, software engineer, illustrator, animator, and van outfitter, bringing 25 years across product design, software, cloud infrastructure, horticulture, film, and social justice to the MIT Media Lab.
             </p>
             <p class="reveal">
-              My work moves between code and craft: shaping small, accessible AI
-              systems, playful spatial experiences, and tools alongside marginalized
-              communities. As a trans, disabled van-dweller in New York City, I
+              As a transmasc nonbinary, disabled van-dweller in New York City, I
               have learned to treat social and material limits as the mother of
-              invention—grounding these projects in playful design, environmental
-              practice, storytelling, and social justice.
+              invention— grounding these projects in playful design, environmental
+              practice, storytelling, and social justice. 
             </p>
           </div>
         </div>
@@ -76,20 +72,31 @@
               <span>01 / Wearable intelligence</span>
               <span>R&D In Progress</span>
             </div>
-            <div class="project-art project-art--sense" aria-label="Abstract visualization of a lightweight sensing device">
-              <div class="sense-orbit"></div>
-              <div class="sense-core">LOW</div>
-              <div class="sense-signal signal-one"></div>
-              <div class="sense-signal signal-two"></div>
-              <div class="sense-signal signal-three"></div>
+            <div class="project-art" role="img" aria-label="A salsa music waveform feeds a wrist-worn haptic device beside a dancing couple.">
+              <svg class="project-illustration" viewBox="0 0 640 300" aria-hidden="true" focusable="false">
+                <path d="M38 150h20l12-18 16 36 18-70 18 104 18-74 17 22h45" />
+                <path d="M142 72v20l17-4V67l-17 5" />
+                <circle cx="136" cy="95" r="6" />
+                <circle cx="151" cy="91" r="6" />
+                <path d="M184 150h19m66 0h27" />
+                <path d="M219 112V98h34v14m-34 76v14h34v-14" />
+                <rect x="203" y="112" width="66" height="76" rx="17" />
+                <circle cx="236" cy="150" r="13" />
+                <path d="M236 142v9l6 4m30-5c26-20 53-25 78-17" />
+                <path d="M374 65c10-18 25-27 43-30m66 0c18 4 33 14 43 31" />
+                <circle cx="410" cy="78" r="12" />
+                <circle cx="510" cy="78" r="12" />
+                <path d="M410 91v48m100-48v48" />
+                <path d="M410 102l-24 22m24-22q22-18 45-12m55 12q-28-18-55-12m55 12 24 22" />
+                <circle cx="455" cy="90" r="3" class="filled" />
+                <path d="M410 139l-19 39-14 20m33-59 23 30-4 32m81-62-20 32-10 28m30-60 20 29 15 18" />
+                <path d="M374 223c18-8 35-8 54 0m20-1c20-8 39-7 57 1m-147-86c-6 8-7 16-2 24m-7-27c-9 12-10 24-3 36" />
+              </svg>
             </div>
             <div class="project-copy">
               <h3>Salsa Sense</h3>
               <p>
-                A precision haptic wearable that translates live music into
-                tactile sound: smaller, low-energy models separate instruments
-                and spatial cues in real time, letting people feel individual
-                melodies, rhythms, and performances—not only bass vibrations.
+                A wearable haptic system that combines ultra-compact causal TinyML models, acoustic instrument recognition and rhythmic intelligence to translate live salsa music into independent, instrument-specific tactile patterns in real time—enabling Deaf and hearing dancers alike to feel the musical structure, not just the beat.
               </p>
             </div>
             <div class="project-links">
@@ -103,14 +110,34 @@
               <span>02 / Play & place</span>
               <span>Team project</span>
             </div>
-            <div class="project-art project-art--image" aria-label="Games-Afoot project logo">
-              <img src="./games-afoot-logo.png" alt="Games-Afoot logo" />
-              <img class="project-art-footprints" src="./games-afoot-footprints.svg" alt="" aria-hidden="true" />
+            <div class="project-art" role="img" aria-label="A playful location-based mystery route winds past a historic clock tower, numbered checkpoints, and a magnified 1892 clue toward a finish flag.">
+              <svg class="project-illustration" viewBox="0 0 640 300" aria-hidden="true" focusable="false">
+                <path class="muted" d="M38 61c73 12 111-9 174 2s107-10 169 1 124-9 221 3M29 240c86-16 117 13 193 0s123 14 196 0 112 8 193-4M83 29c-8 43 14 70 5 111s10 78 1 132m170-247c9 47-11 84-2 126s-9 79 1 121m184-243c-11 39 8 77-1 116s10 84 1 125m112-241c8 44-12 77-3 116s-8 77 2 120" />
+                <path class="route" d="M78 218c39-48 79-32 119-17s61 26 91-8 44-71 83-61 36 58 71 75 78 13 119-9" />
+                <path d="M78 185c-16 0-27 12-27 27 0 20 27 45 27 45s27-25 27-45c0-15-11-27-27-27z" />
+                <circle cx="78" cy="212" r="4" class="filled" />
+                <circle cx="198" cy="201" r="19" />
+                <text x="198" y="201">01</text>
+                <circle cx="442" cy="207" r="19" />
+                <text x="442" y="207">02</text>
+                <path d="M288 169h116m-102 0v-47h88v47m-96-47 52-43 52 43m-72 0v47m32-47v47m32-47v47m-53-57V74h25v21m-30-21h35" />
+                <circle cx="337" cy="108" r="9" />
+                <path d="M337 102v6l4 3m-17 58v-19a13 13 0 0 1 26 0v19m-97 20h35m28 0h44" />
+                <path d="M414 63h96v59h-96zm0 0 8 8m88-8-8 8m-88 43 8-8m88 8-8-8" />
+                <text x="435" y="79">CLUE</text>
+                <text x="438" y="99">1892</text>
+                <circle cx="485" cy="103" r="23" />
+                <text x="485" y="103">?</text>
+                <path d="m502 120 18 18m-90-78-7-8m93 2 8-7m-2 82 9 5m-6-88 4-5m-99 54-5 2" />
+                <circle cx="561" cy="198" r="18" />
+                <text x="561" y="198">03</text>
+                <path d="M561 180v-22l22 6-22 6m-11-3-7-5m42 28 8-1" />
+              </svg>
             </div>
             <div class="project-copy">
               <h3>Games-Afoot</h3>
               <p>
-                An AI-generated, location-based scavenger hunt that lets people
+                An AI-generated, geolocation-based scavenger hunt that lets people
                 choose a theme and explore real places together. I created the
                 original concept and backend game logic, translating personalized
                 prompts into clues, routes, and public histories.
@@ -129,11 +156,23 @@
               <span>03 / Resource sharing</span>
               <span>Capstone</span>
             </div>
-            <div class="project-art project-art--map" aria-label="Illustrated map of community water resources">
-              <div class="map-river"></div>
-              <div class="map-ring map-ring-one"></div>
-              <div class="map-ring map-ring-two"></div>
-              <div class="map-marker">H<sub>2</sub>O</div>
+            <div class="project-art" role="img" aria-label="A neighborhood map marks three potable-water sources with water-drop pins.">
+              <svg class="project-illustration" viewBox="0 0 640 300" aria-hidden="true" focusable="false">
+                <path class="muted" d="M35 58c115 35 180-20 295 8s176-11 275 14M25 242c112-30 181 16 296-10s183 11 294-17M92 25c-12 87 27 154 4 250m185-250c18 85-22 159-4 250m188-250c-10 82 25 165 7 250" />
+                <path class="route" d="M155 184c38-26 80-31 125-14s90 29 136 5 80-41 117-43" />
+                <g transform="translate(155 166)">
+                  <path d="M0-34c-19 0-31 14-31 31 0 22 31 51 31 51s31-29 31-51C31-20 19-34 0-34z" />
+                  <path d="M0-18s-11 15-11 22a11 11 0 0 0 22 0C11-3 0-18 0-18z" />
+                </g>
+                <g transform="translate(416 175)">
+                  <path d="M0-34c-19 0-31 14-31 31 0 22 31 51 31 51s31-29 31-51C31-20 19-34 0-34z" />
+                  <path d="M0-18s-11 15-11 22a11 11 0 0 0 22 0C11-3 0-18 0-18z" />
+                </g>
+                <g transform="translate(522 109)">
+                  <path d="M0-34c-19 0-31 14-31 31 0 22 31 51 31 51s31-29 31-51C31-20 19-34 0-34z" />
+                  <path d="M0-18s-11 15-11 22a11 11 0 0 0 22 0C11-3 0-18 0-18z" />
+                </g>
+              </svg>
             </div>
             <div class="project-copy">
               <h3>Waterwitch</h3>
@@ -156,10 +195,30 @@
               <span>04 / Local generative art</span>
               <span>Ongoing</span>
             </div>
-            <div class="project-art project-art--loft" aria-label="Abstract warm garden-inspired painting style">
-              <div class="paint-sun"></div>
-              <div class="paint-field field-one"></div>
-              <div class="paint-field field-two"></div>
+            <div class="project-art" role="img" aria-label="Thirty-three paintings feed a locked local LoRA model that makes new images while protecting the artist's style.">
+              <svg class="project-illustration" viewBox="0 0 640 300" aria-hidden="true" focusable="false">
+                <path d="M320 42 402 74v66c0 52-34 91-82 116-48-25-82-64-82-116V74z" />
+                <rect x="46" y="80" width="110" height="140" />
+                <rect x="58" y="68" width="110" height="140" />
+                <rect x="70" y="56" width="110" height="140" />
+                <rect x="82" y="68" width="86" height="112" />
+                <circle cx="142" cy="98" r="11" />
+                <path d="M90 145c15-21 27-21 42 0s24 20 29 9m-71 15h76" />
+                <text x="126" y="239">33 PAINTINGS</text>
+                <path d="M194 150h47m-9-9 9 9-9 9" />
+                <rect x="272" y="108" width="96" height="84" rx="8" />
+                <path d="M288 94v14m20-14v14m20-14v14m20-14v14m-60 84v14m20-14v14m20-14v14m20-14v14m-78-70h-14m14 20h-14m14 20h-14m92-40h14m-14 20h14m-14 20h14" />
+                <path d="M310 143v-8a10 10 0 0 1 20 0v8m-23 0h26v23h-26z" />
+                <circle cx="323" cy="153" r="2" class="filled" />
+                <path d="M323 156v5" />
+                <text x="320" y="180">LOCAL LoRA</text>
+                <path d="M405 150h42m-9-9 9 9-9 9" />
+                <rect x="474" y="56" width="110" height="140" />
+                <rect x="486" y="68" width="86" height="112" />
+                <circle cx="546" cy="98" r="11" />
+                <path d="M494 145c15-16 27-26 42-8s24 18 29 7m-71 25h76" />
+                <text x="529" y="239">NEW IMAGE</text>
+              </svg>
             </div>
             <div class="project-copy">
               <h3>Keeping AI local</h3>
@@ -172,7 +231,6 @@
             </div>
             <div class="project-links">
               <a href="https://github.com/JaimeMitchell/Mom_Painting_Style_GenAI" target="_blank" rel="noreferrer">LoRA repository ↗</a>
-              <a href="https://github.com/JaimeMitchell/askmydocs-v2" target="_blank" rel="noreferrer">Local document AI ↗</a>
               <a href="https://www.youtube.com/watch?v=fdCbw3xcqR8" target="_blank" rel="noreferrer">Demo video ↗</a>
             </div>
           </article>
@@ -190,38 +248,38 @@
           </h2>
           <div class="timeline reveal">
             <article>
-              <time>2024—25</time>
+              <span class="timeline-period">2 Years</span>
               <div>
-                <h3>Oracle</h3>
-                <p>DevOps Cloud Engineer</p>
+                <h3>Cloud infrastructure & DevOps</h3>
+                <p><strong>Oracle</strong><br />DevOps Cloud Engineer — AI/ML systems, automation, observability, and incident response.</p>
               </div>
             </article>
             <article>
-              <time>2023—24</time>
+              <span class="timeline-period">5 Years</span>
               <div>
-                <h3>Seagen</h3>
-                <p>Software Developer & Data Engineer</p>
+                <h3>Software & data engineering</h3>
+                <p><strong>Seagen</strong><br />Software Engineer & Data Engineer — ETL pipelines, monitoring, dashboards, and cloud delivery.</p>
               </div>
             </article>
             <article>
-              <time>25+ Years</time>
+              <span class="timeline-period">25+ Years</span>
               <div>
-                <h3>Product designer & digital creative</h3>
-                <p><strong>Toys “R” Us · Manhattan Toy</strong><br />Freelance product design & digital creation</p>
+                <h3>Product design & digital creation</h3>
+                <p><strong>Toys “R” Us · Manhattan Toy</strong><br />Product (Toy) Designer; freelance product design & digital creation.</p>
               </div>
             </article>
             <article>
-              <time>18 Years</time>
+              <span class="timeline-period">18 Years</span>
               <div>
                 <h3>Public spaces & landscapes</h3>
-                <p>Arborist, horticulturist, educator, and gardener<br />Central Park Conservancy · UC Berkeley Botanical Garden · City of Oakland Gardens at Lake Merritt</p>
+                <p><strong>Central Park Conservancy · UC Berkeley Botanical Garden · City of Oakland Gardens at Lake Merritt</strong><br />Arborist, horticulturist, educator, and gardener.</p>
               </div>
             </article>
             <article>
-              <time>10 Years</time>
+              <span class="timeline-period">10 Years</span>
               <div>
                 <h3>Music video production</h3>
-                <p>Director of Photography, editor, and animator</p>
+                <p>Music videographer & digital creative — Director of Photography, editor, and animator.</p>
               </div>
             </article>
           </div>
