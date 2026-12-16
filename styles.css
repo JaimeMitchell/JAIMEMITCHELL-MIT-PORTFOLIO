@@ -284,7 +284,8 @@ nav a:hover::after,
   line-height: 1.55;
 }
 
-.practice-columns p:first-child {
+.practice-columns p:first-child,
+.practice-columns p:last-child {
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(24px, 2.2vw, 32px);
   line-height: 1.25;
